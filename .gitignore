@@ -1,0 +1,10 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+
+# VS Code
+.vscode/
+
+# Dataset (keep only if you don't want to upload it)
+string_match/
